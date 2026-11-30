@@ -1,5 +1,14 @@
 # To vibe or not to vibe
 
+This material was used in the "To Vibe or Not to Vibe" workshop at the
+EnhancerSymposium 2026:
+
+- [ToVibeOrNotToVibe.pdf](ToVibeOrNotToVibe.pdf): the slides of the workshop
+- [YourWork-1.pdf](YourWork-1.pdf) and [YourWork-2.pdf](YourWork-2.pdf): what
+  the participants of the two sessions wrote down in the group work on "What
+  is vibe-coding?", "Keeping your Brain Active", and "Many (Human, LLM)
+  collaborations"
+
 Reading material for a short talk on vibe coding: what it is, what it does to
 our brain, and what it does to the way we work together. Each of the three
 parts below links a few papers with a one-paragraph summary.
